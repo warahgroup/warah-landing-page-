@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>WARAH AI Solutions</title>
+<meta name="claude:search" content="Landing page for WARAH AI Solutions, which builds custom AI agents for large businesses. A black and gold 3D temple-style tower comes apart floor by floor as you scroll, each floor standing for one agent. Visitors can read in English or Tamil, see twelve department agents, a CEO agent and six other software services, and ask for a two-month free trial of two agents through a form.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="WARAH AI Solutions builds custom AI agents for large businesses, led by one CEO agent. From Thanjavur, Tamil Nadu. Try two agents free for two months.">
+<meta property="og:title" content="WARAH AI Solutions">
+<meta property="og:description" content="Custom AI agents for big business, led by a CEO agent. Try any two free for two months.">
+<meta property="og:image" content="https://warahgroup.github.io/warah-landing-page-/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-3 0 36 36'%3E%3Cpath fill='%23c08a2e' d='M14 0h2v5h-2zM10 11q0-6 5-6t5 6zM8 13h14l1 5H7zM5 20h20l1.5 6h-23zM2 28h26l2 8h-10v-4h-10v4H0z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mukta+Malar:wght@400;500;600;700&family=Tiro+Tamil&display=swap">
+<style>
+:root{color-scheme:dark;--ground:#0e0c0a;--deep:#070605;--ivory:#f8f0e0;--soft:#d6cab4;--gold:#e6bb63;--ink:#17120c;--brown:#5b4a33;--head:Marcellus,"Tiro Tamil",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:var(--ivory);font:17px/1.6 "Mukta Malar",system-ui,sans-serif;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(circle at 68% 42%,#4a3516 0,#1f1810 40%,#0a0807 100%)}
+#stage{position:fixed;inset:0;width:100%;height:100%;z-index:-1;display:block}
+h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(35px,5vw,64px)}
+h2{font-size:clamp(30px,3.8vw,48px)}
+h3{font-size:clamp(22px,2vw,27px)}
+:lang(ta) h1{font-size:clamp(29px,3.7vw,47px);line-height:1.3}
+:lang(ta) h2{font-size:clamp(26px,3vw,38px);line-height:1.35}
+:lang(ta) h3{line-height:1.4}
+:lang(ta) #work li h3{font-size:19px}
+:lang(ta) header .btn{font-size:15px;padding-inline:16px;white-space:nowrap}
+:lang(ta) header nav{gap:16px}
+p{margin:0;max-width:60ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(16px,4vw)}
+.band{padding-block:clamp(72px,10vw,136px)}
+
+header{position:fixed;inset:0 0 auto;z-index:20;background:#0a0807f7}
+header .wrap{display:flex;align-items:center;gap:26px;height:68px}
+.logo{display:flex;align-items:center;gap:11px;font:400 20px/1 var(--head);text-decoration:none;margin-right:auto;white-space:nowrap}
+.logo svg{width:30px;height:36px;flex:none}
+nav{display:flex;gap:22px;white-space:nowrap}
+nav a{text-decoration:none;padding:10px 0;font-size:16px}
+nav a:hover{color:var(--gold)}
+#lang{background:none;border:1px solid #f8f0e066;color:inherit;border-radius:4px;min-height:44px;padding:0 14px;font:600 16px "Mukta Malar",sans-serif;cursor:pointer}
+#lang:hover{border-color:var(--gold);color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:8px 26px;border-radius:4px;border:1px solid var(--gold);background:linear-gradient(#f3d080,#dba847);color:var(--ink);font:700 17px/1.3 "Mukta Malar",sans-serif;text-decoration:none;cursor:pointer;text-align:center}
+.btn:hover{background:#f8dc98}
+.btn.line{background:#0a080799;color:var(--ivory);border-color:#f8f0e080}
+.btn.line:hover{border-color:var(--gold);color:var(--gold)}
+.row{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+
+#hero{min-height:100svh;display:flex;align-items:center;padding-top:68px}
+#hero .wrap{width:100%}
+#hero .copy{width:min(570px,50%)}
+#hero p{margin-top:22px;font-size:19px;color:var(--soft)}
+#hero small{display:block;margin-top:26px;font-size:16px;color:var(--gold)}
+
+#story .step{min-height:125vh;display:flex;align-items:center}
+#story .step div{width:min(430px,42%)}
+#story p{margin-top:16px;color:var(--soft);font-size:18px}
+#labels{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:0}
+#labels span{position:absolute;left:0;top:0;white-space:nowrap;font:400 20px/1 var(--head);color:var(--ivory);padding-left:58px;text-shadow:0 1px 8px #0a0807}
+#labels span::before{content:"";position:absolute;left:0;top:50%;width:48px;height:1px;background:var(--gold)}
+#labels .ceo{color:var(--gold);font-size:25px}
+
+.intro{display:grid;grid-template-columns:1.1fr 1fr;gap:20px 60px;align-items:end}
+.intro p{color:var(--soft)}
+#ceo .intro,#agents .intro,#services .intro,#work h2{background:#0a0807d9;border:1px solid #e6bb6355;border-radius:6px;padding:clamp(22px,3vw,40px)}
+.day{list-style:none;margin:0;padding:0}
+.day li{width:min(450px,46%);margin-top:46vh;padding:clamp(24px,3vw,38px);background:#0a0807e6;border:1px solid #e6bb6366;border-radius:6px;box-shadow:0 30px 60px #0009}
+.day li:nth-child(even){margin-left:auto}
+.day time{display:block;font:400 clamp(44px,5vw,68px)/1 var(--head);color:var(--gold);margin-bottom:14px}
+.day p{color:var(--soft);margin-top:10px}
+.day+p{margin:30vh auto 0;width:fit-content;font-size:16px;background:#0a0807e6;padding:12px 20px;border-radius:6px}
+#work h2{width:fit-content}
+.list{margin-top:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.list article{padding:28px 26px 32px;background:linear-gradient(150deg,#2b2115,#120e0a 55%);color:var(--ivory);border-radius:6px;border-top:1px solid #e6bb63;box-shadow:0 5px 0 #a97f34,0 26px 36px -10px #17120c70}
+.list h3{color:var(--gold)}
+.list p{margin-top:10px;color:var(--soft)}
+.serve{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.serve article{display:grid;grid-template-columns:76px minmax(0,1fr);gap:26px;align-items:start;padding:34px 30px;background:#0a0807ec;border:1px solid #e6bb6355;border-radius:6px;box-shadow:0 26px 40px #0008}
+.serve svg{width:76px;fill:none;stroke:var(--gold);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.serve p{margin-top:10px;color:var(--soft)}
+.any{margin-top:34px;background:#0a0807e0;padding:20px 24px;border-radius:6px;font-size:19px;max-width:none}
+
+#work .steps{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+#work li,.faq div{background:#0a0807e0;border-radius:6px;padding:24px 22px 28px}
+#work li{border-top:3px solid var(--gold)}
+#work li p{margin-top:10px;color:var(--soft)}
+.faq{margin-top:44vh;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.faq p{margin-top:10px;color:var(--soft)}
+
+#free{min-height:125vh;display:flex;align-items:center}
+#free .copy{width:min(500px,46%)}
+#free .two{font:400 clamp(150px,20vw,270px)/.8 var(--head);color:var(--gold);margin-bottom:28px}
+#free p{margin-top:18px;font-size:19px;color:var(--soft)}
+
+#start{background:var(--ivory);color:var(--ink)}
+#start .wrap{display:grid;grid-template-columns:1fr 1.35fr;gap:44px 80px}
+#start .side p{margin-top:18px;color:var(--brown)}
+form.lead{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+form.lead label,legend{font-weight:600;font-size:16px}
+.wide{grid-column:1/-1}
+input,select,textarea{width:100%;min-height:50px;margin-top:6px;padding:10px 13px;font:16px "Mukta Malar",sans-serif;color:var(--ink);background:#fff;border:1px solid #8d7d63;border-radius:4px;color-scheme:light}
+textarea{min-height:104px;resize:vertical}
+#start :focus-visible{outline-color:#8a5a00}
+fieldset{border:0;margin:0;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:10px}
+.chips label{position:relative;font-weight:500}
+.chips input{position:absolute;opacity:0;inset:0;margin:0;min-height:0;height:100%;cursor:pointer}
+.chips span{display:flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid #8d7d63;border-radius:4px;background:#fff}
+.chips input:checked+span{background:var(--ink);border-color:var(--ink);color:var(--gold)}
+.chips input:focus-visible+span{outline:3px solid #8a5a00;outline-offset:2px}
+.chips input:disabled+span{opacity:.45}
+.trap{position:absolute;left:-9999px}
+#note{font-weight:600;min-height:1.6em;max-width:none}
+#note.bad{color:#a01021}#note.good{color:#0d5c47}
+footer{background:var(--deep);padding-block:52px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px 60px;align-items:center;justify-content:space-between}
+footer p{color:var(--soft)}
+footer .ta{font:400 22px/1.5 "Tiro Tamil",serif;color:var(--gold)}
+
+@media(max-width:1120px){nav{display:none}}
+@media(max-width:1000px){nav{display:none}.list{grid-template-columns:1fr 1fr}#work .steps{grid-template-columns:1fr 1fr}.faq{grid-template-columns:1fr}}
+@media(max-width:800px){
+ header .wrap{gap:12px;height:62px}.logo{font-size:17px}header .btn{display:none}
+ #hero{align-items:flex-start;padding-top:98px}#hero .copy{width:auto}#hero p{font-size:17px;margin-top:14px}#hero .row{margin-top:20px}#hero small{margin-top:16px}
+ #story .step{align-items:flex-end;padding-bottom:9vh}
+ #story .step div{width:auto;background:#0a0807eb;padding:22px;border-radius:6px}
+ #labels span{font-size:15px;padding-left:28px}#labels span::before{width:22px}#labels .ceo{font-size:18px}
+ .intro,#start .wrap{grid-template-columns:minmax(0,1fr)}
+ #free{align-items:flex-end;padding-bottom:12vh}#free .copy{width:auto;background:#0a0807eb;padding:26px 22px;border-radius:6px}#free .two{font-size:120px}
+}
+@media(max-width:800px){.serve{grid-template-columns:minmax(0,1fr)}.serve article{grid-template-columns:52px minmax(0,1fr);gap:18px;padding:26px 20px}.serve svg{width:52px}}
+@media(max-width:560px){.list{grid-template-columns:minmax(0,1fr)}.day li{width:auto}#hero .line{display:none}form.lead,#work .steps{grid-template-columns:minmax(0,1fr)}.btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<header><div class="wrap">
+ <a class="logo" href="#hero"><svg viewBox="0 0 30 36" fill="#e9bd62" aria-hidden="true"><path d="M14 0h2v5h-2zM10 11q0-6 5-6t5 6zM8 13h14l1 5H7zM5 20h20l1.500 6h-23zM2 28h26l2 8h-10v-4h-10v4H0z"/></svg>WARAH AI Solutions</a>
+ <nav><a href="#ceo" data-t="n1">CEO agent</a><a href="#agents" data-t="n2">Agents</a><a href="#services" data-t="n4">Services</a><a href="#work" data-t="n3">How we work</a></nav>
+ <button id="lang" type="button" lang="ta">தமிழ்</button>
+ <a class="btn" href="#start" data-t="cta">Get your 2 free agents</a>
+</div></header>
+
+<main>
+<section id="hero" data-pose="hero"><div class="wrap"><div class="copy">
+ <h1 data-t="h1">AI agents for big business, led by a CEO agent</h1>
+ <p data-t="hp">We build custom agents for your sales, support, finance and operations. One CEO agent directs them all and reports to you. Try any two agents free for two months.</p>
+ <div class="row"><a class="btn" href="#start" data-t="cta">Get your 2 free agents</a><a class="btn line" href="#ceo" data-t="try">Meet the CEO agent</a></div>
+ <small data-t="from">Proudly from Thanjavur, Tamil Nadu</small>
+</div></div></section>
+
+<section id="story"><div class="wrap">
+ <div class="step" data-pose="base"><div><h2 data-t="s1">It stands on the systems you already use</h2><p data-t="s1p">Your accounts, stock, customer records, email and WhatsApp are the foundation. Agents are built around them, so your teams keep the tools they know.</p></div></div>
+ <div class="step" data-pose="apart"><div><h2 data-t="s2">Every floor is an agent with one job</h2><p data-t="s2p">Each agent learns one department well. It has its own duties, its own limits and a named person in your company it answers to.</p></div></div>
+ <div class="step" data-pose="crown"><div><h2 data-t="s3">The CEO agent sits at the crown</h2><p data-t="s3p">It asks each agent for the facts, weighs them together, and brings you one clear recommendation. You make the decision.</p></div></div>
+</div></section>
+
+<section id="ceo" class="band" data-pose="hall"><div class="wrap">
+ <div class="intro"><h2 data-t="d1">A day with your CEO agent</h2><p data-t="d1p">It works above every other agent, sees across departments, and keeps the small matters off your desk so that the important ones reach you in time.</p></div>
+ <ol class="day">
+  <li><time>8:00</time><h3 data-t="t1">The morning brief</h3><p data-t="t1p">Cash, orders, complaints and staffing on one page, with the two or three things that need you today.</p></li>
+  <li><time>10:30</time><h3 data-t="t2">An early warning</h3><p data-t="t2p">Operations reports low stock and Sales reports a large order. The CEO agent connects the two before it becomes a delay.</p></li>
+  <li><time>1:00</time><h3 data-t="t3">Decisions, ready to sign</h3><p data-t="t3p">Each request arrives with the facts, the options and a recommendation. You approve it or send it back.</p></li>
+  <li><time>4:00</time><h3 data-t="t4">Ready for the meeting</h3><p data-t="t4p">The client's history, open issues and payment record, gathered from every department before you walk in.</p></li>
+  <li><time>7:00</time><h3 data-t="t5">The closing report</h3><p data-t="t5p">What was decided, what was done, and what is still waiting on someone, by name.</p></li>
+ </ol>
+ <p data-t="d3">This is an example day. Yours is designed around how you run your company.</p>
+</div></section>
+
+<section id="agents" class="band" data-pose="side"><div class="wrap">
+ <div class="intro"><h2 data-t="a0">An agent for every department</h2><p data-t="a0p">Start with the one that costs you the most time. Add others when it has proved itself.</p></div>
+ <div class="list">
+  <article><h3 data-t="g1">Sales</h3><p data-t="g1p">Answers enquiries, prepares quotations and follows up until there is a yes or a no.</p></article>
+  <article><h3 data-t="g2">Support</h3><p data-t="g2p">Replies to customers day and night, and passes difficult cases to your team with the full history.</p></article>
+  <article><h3 data-t="g3">Finance</h3><p data-t="g3p">Matches invoices, chases overdue payments politely and reports your cash position.</p></article>
+  <article><h3 data-t="g4">Operations</h3><p data-t="g4p">Watches stock, orders and deliveries, and warns you before something runs out or runs late.</p></article>
+  <article><h3 data-t="g5">HR</h3><p data-t="g5p">Screens applications, schedules interviews and answers staff questions on leave and policy.</p></article>
+  <article><h3 data-t="g6">Marketing</h3><p data-t="g6p">Plans campaigns, drafts content in Tamil and English, and reports what brought customers.</p></article>
+  <article><h3 data-t="g7">Purchasing</h3><p data-t="g7p">Collects supplier quotes, compares them side by side and tracks every purchase order.</p></article>
+  <article><h3 data-t="g8">Quality</h3><p data-t="g8p">Logs defects, finds the pattern behind them and follows each fix until it is closed.</p></article>
+  <article><h3 data-t="g9">Compliance</h3><p data-t="g9p">Keeps a calendar of filings and renewals, gathers the papers and reminds the right person.</p></article>
+  <article><h3 data-t="g10">Dealer network</h3><p data-t="g10p">Takes dealer orders, answers price and stock questions, and notices who has gone quiet.</p></article>
+  <article><h3 data-t="g11">IT help desk</h3><p data-t="g11p">Solves everyday staff problems and raises a complete ticket for the ones it cannot.</p></article>
+  <article><h3 data-t="g12">Reports</h3><p data-t="g12p">Builds the weekly and monthly reports your managers now prepare by hand.</p></article>
+ </div>
+ <p class="any" data-t="any">None of these is taken off a shelf. Each one is built for your company, and if your job is not listed, we will talk about building an agent for it.</p>
+</div></section>
+
+<section id="services" class="band" data-pose="serve"><div class="wrap">
+ <div class="intro"><h2 data-t="v0">What else we build</h2><p data-t="v0p">Agents need good software around them. We make that too, so everything works together from the first day.</p></div>
+ <div class="serve">
+  <article><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 10h48v32H30L18 54V42H8z"/><path d="M19 22h26M19 30h17"/></svg><div><h3 data-t="v1">WhatsApp and Instagram assistants</h3><p data-t="v1p">Customers get answers from your own information at any hour, while you keep using WhatsApp Business on the same number.</p></div></article>
+  <article><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 10h52L38 32v22l-12-6V32z"/><path d="M15 20h34"/></svg><div><h3 data-t="v2">Lead management</h3><p data-t="v2p">Every enquiry becomes a lead card, marked hot, warm or cold, with an alert for the ones worth calling first.</p></div></article>
+  <article><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 8h48v48H8zM8 20h48"/><path d="M19 46V36M32 46V28M45 46V32"/></svg><div><h3 data-t="v3">Business management apps</h3><p data-t="v3p">Stock, sales, customers and reports in one app, built for a mill, a distributor or a shop, and easy to use on a phone.</p></div></article>
+  <article><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M5 12h54v40H5zM5 22h54"/><path d="M11 17h1M17 17h1M23 17h1M20 45l10-13 8 9 5-6 8 10"/></svg><div><h3 data-t="v4">Premium websites</h3><p data-t="v4p">Fast websites with scroll motion and rich photography, designed for your brand in Tamil and English.</p></div></article>
+  <article><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 26 32 8l26 18v30H6z"/><path d="m6 28 26 18 26-18M32 34c-8-6-6-12-2-12l2 2 2-2c4 0 6 6-2 12z"/></svg><div><h3 data-t="v5">Digital invitations and event planning</h3><p data-t="v5p">Animated wedding invitations with guest replies, and a chat planner that keeps track of the whole event.</p></div></article>
+  <article><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 18h13l5-8h16l5 8h13v36H6z"/><circle cx="32" cy="35" r="11"/><path d="M32 30v10M27 35h10"/></svg><div><h3 data-t="v6">Photo AI and virtual try-on</h3><p data-t="v6p">Sorting a full photo shoot into keep, review and reject, or showing a customer how a saree looks on her before she buys.</p></div></article>
+ </div>
+</div></section>
+
+<section id="work" class="band" data-pose="twist"><div class="wrap">
+ <h2 data-t="w0">Every agent is made to measure</h2>
+ <ol class="steps">
+  <li><h3 data-t="w1">Listen</h3><p data-t="w1p">We sit with the people who do the work today and write down how it is really done.</p></li>
+  <li><h3 data-t="w2">Design</h3><p data-t="w2p">You approve what the agent may do alone, what needs a signature, and what it must never touch.</p></li>
+  <li><h3 data-t="w3">Prove</h3><p data-t="w3p">The agent works beside your team on real cases until you are satisfied with its answers.</p></li>
+  <li><h3 data-t="w4">Run</h3><p data-t="w4p">It goes live. The CEO agent joins once there are two or more agents to direct.</p></li>
+ </ol>
+ <div class="faq">
+  <div><h3 data-t="f1">Who is in control?</h3><p data-t="f1p">You are. Payments, contracts and messages above the limits you set wait for a person to approve them.</p></div>
+  <div><h3 data-t="f2">What happens to our data?</h3><p data-t="f2p">Where it is stored, who can see it and how long it is kept are agreed in writing before any system is connected.</p></div>
+  <div><h3 data-t="f3">Will it work in Tamil?</h3><p data-t="f3p">Yes. Agents can read and reply in Tamil and English, and switch when your customer does.</p></div>
+ </div>
+</div></section>
+
+<section id="free" data-pose="two"><div class="wrap" style="width:100%"><div class="copy">
+ <div class="two" aria-hidden="true">2</div>
+ <h2 data-t="o1">Two agents, free for two months</h2>
+ <p data-t="o1p">Every new customer can choose any two agents and use them free for two months, inside their own business. After that, you decide whether to keep them.</p>
+ <div class="row"><a class="btn" href="#start" data-t="cta">Get your 2 free agents</a></div>
+</div></div></section>
+
+<section id="start" class="band"><div class="wrap">
+ <div class="side"><h2 data-t="c0">Tell us about your business</h2><p data-t="c0p">We will reply to arrange a first conversation, in Tamil or English. What your free trial covers is confirmed in writing before we begin.</p></div>
+ <form class="lead" id="lead" novalidate>
+  <label><span data-t="c1">Your name</span><input id="f-name" name="name" autocomplete="name" required maxlength="100"></label>
+  <label><span data-t="c2">Company</span><input id="f-company" name="company" autocomplete="organization" required maxlength="150"></label>
+  <label><span data-t="c3">Work email</span><input id="f-email" name="email" type="email" autocomplete="email" required maxlength="150"></label>
+  <label><span data-t="c4">Phone or WhatsApp</span><input id="f-phone" name="phone" type="tel" autocomplete="tel" required maxlength="25"></label>
+  <label class="wide"><span data-t="c5">Number of employees</span><select id="f-size" name="size"><option>1–50</option><option selected>51–200</option><option>201–1000</option><option>1000+</option></select></label>
+  <fieldset class="wide"><legend data-t="c6">Which two agents would you like free?</legend><div class="chips" id="chips"></div></fieldset>
+  <label class="wide"><span data-t="c7">What should they take off your hands? (optional)</span><textarea id="f-message" name="message" maxlength="2000"></textarea></label>
+  <label class="trap" aria-hidden="true">Website<input id="f-website" name="website" tabindex="-1" autocomplete="off"></label>
+  <div class="wide"><button class="btn" id="send" data-t="cta">Get your 2 free agents</button></div>
+  <p id="note" class="wide" role="status"></p>
+ </form>
+</div></section>
+</main>
+<footer><div class="wrap">
+ <div><a class="logo" href="#hero">WARAH AI Solutions</a><p style="margin-top:12px" data-t="ft">AI agents for big business. Thanjavur, Tamil Nadu, India.</p></div>
+ <p class="ta" lang="ta">தஞ்சாவூரிலிருந்து பெருமையுடன்</p>
+</div></footer>
+
+<script>
+/* ===== SETTINGS =====
+   Paste the Web app URL of your Google Sheet script here (see google-sheet-setup.md).
+   While it is empty, the form says plainly that nothing was sent. */
+const SHEET_URL = "";
+</script>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const TA={n1:'CEO ஏஜென்ட்',n2:'ஏஜென்ட்கள்',n3:'எங்கள் செயல்முறை',cta:'2 இலவச ஏஜென்ட்கள் பெறுங்கள்',
+h1:'பெரிய நிறுவனங்களுக்கான AI ஏஜென்ட்கள், வழிநடத்த ஒரு CEO ஏஜென்ட்',
+hp:'உங்கள் விற்பனை, வாடிக்கையாளர் சேவை, நிதி, செயல்பாடுகளுக்கு ஏற்ற ஏஜென்ட்களை உருவாக்குகிறோம். ஒரு CEO ஏஜென்ட் அனைத்தையும் வழிநடத்தி உங்களுக்கு அறிக்கை தரும். எந்த இரண்டு ஏஜென்ட்களையும் இரண்டு மாதங்கள் இலவசமாகப் பயன்படுத்திப் பாருங்கள்.',
+try:'CEO ஏஜென்ட்டைச் சந்தியுங்கள்',from:'தஞ்சாவூரிலிருந்து பெருமையுடன், தமிழ்நாடு',
+s1:'நீங்கள் ஏற்கெனவே பயன்படுத்தும் அமைப்புகளே அடித்தளம்',s1p:'உங்கள் கணக்குகள், சரக்கு இருப்பு, வாடிக்கையாளர் பதிவுகள், மின்னஞ்சல், WhatsApp ஆகியவையே அடித்தளம். அவற்றைச் சுற்றியே ஏஜென்ட்கள் உருவாகின்றன. உங்கள் குழு பழகிய கருவிகளையே தொடர்ந்து பயன்படுத்தலாம்.',
+s2:'ஒவ்வொரு தளமும் ஒரே பணிக்கான ஒரு ஏஜென்ட்',s2p:'ஒவ்வொரு ஏஜென்ட்டும் ஒரு துறையை நன்கு கற்றுக்கொள்கிறது. அதற்கெனக் கடமைகள், வரம்புகள், பதில் சொல்ல வேண்டிய ஒரு பொறுப்பாளர் உண்டு.',
+s3:'சிகரத்தில் CEO ஏஜென்ட்',s3p:'ஒவ்வொரு ஏஜென்ட்டிடமும் தகவல்களைக் கேட்டு, ஒன்றாக ஆராய்ந்து, தெளிவான ஒரு பரிந்துரையைத் தருகிறது. முடிவெடுப்பது நீங்கள்.',
+d1:'உங்கள் CEO ஏஜென்ட்டுடன் ஒரு நாள்',d1p:'மற்ற எல்லா ஏஜென்ட்களுக்கும் மேலிருந்து, அனைத்துத் துறைகளையும் பார்க்கிறது. சிறிய விஷயங்களைத் தானே கவனித்து, முக்கியமானவற்றை உரிய நேரத்தில் உங்களிடம் கொண்டுவருகிறது.',
+d3:'இது ஓர் எடுத்துக்காட்டு நாள். உங்களுடையது, நீங்கள் நிறுவனத்தை நடத்தும் முறைக்கேற்ப வடிவமைக்கப்படும்.',t1:'காலைச் சுருக்கம்',t1p:'பண இருப்பு, ஆர்டர்கள், புகார்கள், பணியாளர் நிலை அனைத்தும் ஒரே பக்கத்தில். இன்று நீங்கள் கவனிக்க வேண்டிய இரண்டு மூன்று விஷயங்களும் அதில் இருக்கும்.',t2:'முன்கூட்டிய எச்சரிக்கை',t2p:'சரக்கு குறைவதாகச் செயல்பாடுகள் ஏஜென்ட் சொல்கிறது. பெரிய ஆர்டர் வந்ததாக விற்பனை ஏஜென்ட் சொல்கிறது. தாமதம் ஆகும் முன் CEO ஏஜென்ட் இரண்டையும் இணைத்துப் பார்க்கிறது.',t3:'கையெழுத்துக்குத் தயாரான முடிவுகள்',t3p:'ஒவ்வொரு கோரிக்கையும் தகவல்கள், வழிகள், பரிந்துரையுடன் வரும். நீங்கள் ஒப்புதல் தரலாம் அல்லது திருப்பி அனுப்பலாம்.',t4:'சந்திப்புக்குத் தயார்',t4p:'வாடிக்கையாளரின் வரலாறு, தீராத சிக்கல்கள், கட்டண விவரம் அனைத்தும் நீங்கள் உள்ளே செல்லும் முன் தயார்.',t5:'நிறைவு அறிக்கை',t5p:'என்ன முடிவானது, என்ன முடிந்தது, யாரிடம் எது காத்திருக்கிறது என்பது பெயருடன்.',
+a0:'ஒவ்வொரு துறைக்கும் ஓர் ஏஜென்ட்',a0p:'உங்கள் நேரத்தை அதிகம் எடுக்கும் துறையில் தொடங்குங்கள். அது தன்னை நிரூபித்த பிறகு மற்றவற்றைச் சேருங்கள்.',
+g1:'விற்பனை',g1p:'விசாரணைகளுக்குப் பதிலளித்து, விலைப்பட்டியல் தயாரித்து, முடிவு தெரியும் வரை பின்தொடரும்.',
+g2:'வாடிக்கையாளர் சேவை',g2p:'இரவும் பகலும் வாடிக்கையாளர்களுக்குப் பதிலளிக்கும். கடினமானவற்றை முழு விவரத்துடன் உங்கள் குழுவிடம் ஒப்படைக்கும்.',
+g3:'நிதி',g3p:'பில்களைச் சரிபார்த்து, நிலுவைத் தொகையைப் பணிவுடன் நினைவூட்டி, பண இருப்பைத் தெரிவிக்கும்.',
+g4:'செயல்பாடுகள்',g4p:'சரக்கு, ஆர்டர், டெலிவரி ஆகியவற்றைக் கவனித்து, தீர்ந்துபோகும் முன் அல்லது தாமதமாகும் முன் எச்சரிக்கும்.',
+g5:'மனிதவளம்',g5p:'விண்ணப்பங்களைப் பரிசீலித்து, நேர்காணல்களை ஏற்பாடு செய்து, விடுப்பு, விதிகள் பற்றிய கேள்விகளுக்குப் பதிலளிக்கும்.',
+g6:'மார்க்கெட்டிங்',g6p:'பிரச்சாரங்களைத் திட்டமிட்டு, தமிழிலும் ஆங்கிலத்திலும் உள்ளடக்கம் எழுதி, எது வாடிக்கையாளர்களைக் கொண்டுவந்தது என்று சொல்லும்.',
+g7:'கொள்முதல்',g7p:'சப்ளையர்களின் விலைகளைப் பெற்று, ஒப்பிட்டு, ஒவ்வொரு கொள்முதல் ஆர்டரையும் கண்காணிக்கும்.',
+g8:'தரக் கட்டுப்பாடு',g8p:'குறைபாடுகளைப் பதிவு செய்து, அவற்றின் பொதுவான காரணத்தைக் கண்டறிந்து, சரியாகும் வரை பின்தொடரும்.',
+g9:'சட்ட இணக்கம்',g9p:'தாக்கல், புதுப்பித்தல் தேதிகளைக் கண்காணித்து, ஆவணங்களைத் திரட்டி, உரியவருக்கு நினைவூட்டும்.',
+g10:'டீலர் நெட்வொர்க்',g10p:'டீலர் ஆர்டர்களைப் பெற்று, விலை, இருப்புக் கேள்விகளுக்குப் பதிலளித்து, யார் ஆர்டர் செய்வதை நிறுத்தினர் என்று கவனிக்கும்.',
+g11:'ஐடி உதவி மையம்',g11p:'ஊழியர்களின் அன்றாடச் சிக்கல்களைத் தீர்க்கும். முடியாதவற்றை முழு விவரத்துடன் பதிவு செய்யும்.',
+g12:'அறிக்கைகள்',g12p:'உங்கள் மேலாளர்கள் இப்போது கையால் தயாரிக்கும் வார, மாத அறிக்கைகளை உருவாக்கும்.',
+any:'இவை எதுவும் தயார் நிலையில் விற்கப்படுவதல்ல. ஒவ்வொன்றும் உங்கள் நிறுவனத்துக்காகவே உருவாக்கப்படுகிறது. உங்கள் தேவை இங்கே இல்லையென்றால், அதற்கான ஏஜென்ட்டை உருவாக்குவது பற்றிப் பேசலாம்.',
+n4:'சேவைகள்',v0:'நாங்கள் உருவாக்கும் மற்றவை',v0p:'ஏஜென்ட்களைச் சுற்றி நல்ல மென்பொருளும் தேவை. அதையும் நாங்களே உருவாக்குகிறோம். எனவே முதல் நாளிலிருந்தே அனைத்தும் இணைந்து இயங்கும்.',
+v1:'WhatsApp, Instagram உதவியாளர்கள்',v1p:'வாடிக்கையாளர்களுக்கு எந்த நேரத்திலும் உங்கள் தகவல்களிலிருந்தே பதில் கிடைக்கும். அதே எண்ணில் நீங்கள் WhatsApp Business பயன்படுத்துவதைத் தொடரலாம்.',
+v2:'லீட் மேலாண்மை',v2p:'ஒவ்வொரு விசாரணையும் ஒரு லீட் அட்டையாக மாறும். ஹாட், வார்ம், கோல்ட் எனப் பிரித்து, முதலில் அழைக்க வேண்டியவர்களைத் தெரிவிக்கும்.',
+v3:'வணிக மேலாண்மை செயலிகள்',v3p:'சரக்கு, விற்பனை, வாடிக்கையாளர்கள், அறிக்கைகள் அனைத்தும் ஒரே செயலியில். ஆலை, விநியோகஸ்தர், கடை என உங்கள் தொழிலுக்கு ஏற்ப, போனில் எளிதாகப் பயன்படுத்தலாம்.',
+v4:'பிரீமியம் இணையதளங்கள்',v4p:'ஸ்க்ரோல் அசைவுகளும் சிறந்த படங்களும் கொண்ட வேகமான இணையதளங்கள். தமிழிலும் ஆங்கிலத்திலும் உங்கள் பிராண்டுக்காகவே வடிவமைக்கப்படும்.',
+v5:'டிஜிட்டல் அழைப்பிதழ்கள், நிகழ்வுத் திட்டமிடல்',v5p:'விருந்தினர் பதில்களுடன் கூடிய அனிமேஷன் திருமண அழைப்பிதழ்கள். முழு நிகழ்வையும் கவனித்துக்கொள்ளும் உரையாடல் வழித் திட்டமிடல்.',
+v6:'புகைப்பட AI, மெய்நிகர் உடை அலங்காரம்',v6p:'எடுத்த படங்கள் அனைத்தையும் தரம் பார்த்துப் பிரித்துத் தரும். வாங்கும் முன்பே, புடவை தனக்கு எப்படி இருக்கும் என்று வாடிக்கையாளருக்குக் காட்டும்.',
+w0:'ஒவ்வொரு ஏஜென்ட்டும் உங்களுக்காகவே உருவாக்கப்படுகிறது',w1:'கேட்கிறோம்',w1p:'இன்று அந்த வேலையைச் செய்பவர்களுடன் அமர்ந்து, அது உண்மையில் எப்படி நடக்கிறது என்று எழுதிக்கொள்கிறோம்.',
+w2:'வடிவமைக்கிறோம்',w2p:'ஏஜென்ட் தானாகச் செய்யக்கூடியது, ஒப்புதல் தேவைப்படுவது, தொடவே கூடாதது எது என்று நீங்கள் முடிவு செய்கிறீர்கள்.',
+w3:'நிரூபிக்கிறோம்',w3p:'பதில்களில் உங்களுக்குத் திருப்தி வரும் வரை, உண்மையான வேலைகளில் உங்கள் குழுவுடன் ஏஜென்ட் பணியாற்றும்.',
+w4:'இயக்குகிறோம்',w4p:'ஏஜென்ட் நடைமுறைக்கு வருகிறது. இரண்டு அல்லது அதற்கு மேற்பட்ட ஏஜென்ட்கள் இருக்கும்போது CEO ஏஜென்ட் இணையும்.',
+f1:'கட்டுப்பாடு யாரிடம்?',f1p:'உங்களிடம்தான். நீங்கள் வைத்த வரம்பைத் தாண்டும் பணம், ஒப்பந்தம், செய்தி எதுவும் ஒருவரின் ஒப்புதலுக்குக் காத்திருக்கும்.',
+f2:'எங்கள் தரவு என்னவாகும்?',f2p:'அது எங்கே சேமிக்கப்படும், யார் பார்க்கலாம், எவ்வளவு காலம் இருக்கும் என்பவை, எந்த அமைப்பையும் இணைக்கும் முன் எழுத்துப்பூர்வமாக முடிவாகும்.',
+f3:'தமிழில் வேலை செய்யுமா?',f3p:'ஆம். ஏஜென்ட்கள் தமிழிலும் ஆங்கிலத்திலும் படித்துப் பதிலளிக்கும். வாடிக்கையாளர் மொழி மாறினால் அதுவும் மாறும்.',
+o1:'இரண்டு ஏஜென்ட்கள், இரண்டு மாதங்கள் இலவசம்',o1p:'ஒவ்வொரு புதிய வாடிக்கையாளரும் எந்த இரண்டு ஏஜென்ட்களையும் தேர்ந்தெடுத்து, தங்கள் நிறுவனத்திலேயே இரண்டு மாதங்கள் இலவசமாகப் பயன்படுத்தலாம். அதன் பிறகு தொடர்வதா என்பதை நீங்கள் முடிவு செய்யுங்கள்.',
+c0:'உங்கள் நிறுவனத்தைப் பற்றிச் சொல்லுங்கள்',c0p:'முதல் உரையாடலுக்கு நேரம் குறிக்க, தமிழிலோ ஆங்கிலத்திலோ பதிலளிப்போம். இலவசக் காலத்தில் என்னென்ன அடங்கும் என்பது தொடங்கும் முன் எழுத்துப்பூர்வமாக உறுதி செய்யப்படும்.',
+c1:'உங்கள் பெயர்',c2:'நிறுவனம்',c3:'அலுவலக மின்னஞ்சல்',c4:'தொலைபேசி அல்லது WhatsApp',c5:'ஊழியர்களின் எண்ணிக்கை',c6:'எந்த இரண்டு ஏஜென்ட்கள் இலவசமாக வேண்டும்?',c7:'அவை எந்த வேலையைச் செய்ய வேண்டும்? (விருப்பம்)',
+ft:'பெரிய நிறுவனங்களுக்கான AI ஏஜென்ட்கள். தஞ்சாவூர், தமிழ்நாடு, இந்தியா.'};
+const UI={en:{ceo:'CEO agent',sys:'Your systems',own:'Something else',need:'Please fill in your name, company, a valid email and a phone number.',wait:'Sending…',ok:'Thank you. We have your request and will contact you.',fail:'That did not go through. Please check your connection and try again.',off:'This form is not open yet, so nothing was sent. Please check back soon.'},
+ta:{ceo:'CEO ஏஜென்ட்',sys:'உங்கள் அமைப்புகள்',own:'வேறு ஒன்று',need:'பெயர், நிறுவனம், சரியான மின்னஞ்சல், தொலைபேசி எண்ணை நிரப்பவும்.',wait:'அனுப்பப்படுகிறது…',ok:'நன்றி. உங்கள் கோரிக்கை கிடைத்தது. உங்களைத் தொடர்புகொள்வோம்.',fail:'அனுப்ப முடியவில்லை. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.',off:'இந்தப் படிவம் இன்னும் திறக்கப்படவில்லை, எதுவும் அனுப்பப்படவில்லை. விரைவில் மீண்டும் வாருங்கள்.'}};
+let lang='en';
+const EN={},name=k=>UI[lang][k]?UI[lang][k]:lang==='ta'?TA[k]:EN[k];
+$$('[data-t]').forEach(e=>EN[e.dataset.t]=e.textContent);
+const order=['sys','g4','g3','g5','g2','g1','g6','ceo'];
+$('#labels').innerHTML=order.map(k=>`<span class="${k}"></span>`).join('');
+$('#chips').innerHTML=['ceo',...Array.from({length:12},(_,i)=>'g'+(i+1)),'own'].map(k=>`<label><input type="checkbox" id="pick-${k}" value="${k}"><span></span></label>`).join('');
+function setLang(l){
+ lang=l;document.documentElement.lang=l;
+ $$('[data-t]').forEach(e=>e.textContent=l==='ta'?TA[e.dataset.t]:EN[e.dataset.t]);
+ $('#lang').textContent=l==='ta'?'English':'தமிழ்';$('#lang').lang=l==='ta'?'en':'ta';
+ $$('#labels span').forEach((e,i)=>e.textContent=name(order[i]));
+ $$('#chips span').forEach(e=>e.textContent=name(e.previousElementSibling.value));
+ $('#note').textContent='';
+ try{localStorage.setItem('warah-lang',l)}catch{}
+ dispatchEvent(new Event('resize'));
+}
+$('#lang').onclick=()=>setLang(lang==='en'?'ta':'en');
+$('#chips').onchange=()=>{const c=$$('#chips input'),full=c.filter(x=>x.checked).length>1;c.forEach(x=>x.disabled=full&&!x.checked)};
+
+$('#lead').onsubmit=async e=>{
+ e.preventDefault();const f=e.target,n=$('#note'),u=UI[lang],say=(c,t)=>{n.className='wide '+c;n.textContent=t};
+ const bad=[...f.elements].find(x=>x.willValidate&&!x.checkValidity());
+ if(bad){say('bad',u.need);return bad.focus()}
+ if(!SHEET_URL)return say('bad',u.off);
+ const d=Object.fromEntries(new FormData(f));
+ d.agents=$$('#chips input:checked').map(x=>UI.en[x.value]||EN[x.value]).join(', ');d.language=lang==='ta'?'Tamil':'English';
+ $('#send').disabled=true;say('',u.wait);
+ try{
+  /* text/plain keeps this a simple request, which Google Apps Script accepts */
+  const r=await fetch(SHEET_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(d)});
+  if(!(await r.json()).ok)throw 0;
+  f.reset();$('#chips').onchange();say('good',u.ok);
+ }catch{say('bad',u.fail)}
+ $('#send').disabled=false;
+};
+let saved='en';try{saved=localStorage.getItem('warah-lang')||'en'}catch{}
+setLang(saved==='ta'?'ta':'en');
+}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script>
+if(window.THREE){try{(()=>{
+const T=THREE,cv=document.getElementById('stage'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const R=new T.WebGLRenderer({canvas:cv,alpha:true,antialias:true});
+R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.15;
+const S=new T.Scene(),C=new T.PerspectiveCamera(32,1,.1,120);
+S.fog=new T.Fog(0x14100a,26,52);
+/* reflections: a dark red room with a few warm lamps */
+{const E=new T.Scene(),box=(c,k,x,y,z,w,h,d)=>{const m=new T.Mesh(new T.BoxGeometry(w,h,d),new T.MeshBasicMaterial({color:new T.Color(c).multiplyScalar(k)}));m.position.set(x,y,z);E.add(m)};
+ E.background=new T.Color(0x0d0a07);box('#ffd9a0',9,7,6,4,1,7,5);box('#ffb27a',4,-8,3,2,1,5,7);box('#fff0d8',7,0,10,0,6,1,6);box('#ffb35c',2.4,0,1,-9,12,5,1);box('#ffcf8a',3,2,0,10,3,6,1);
+ S.environment=new T.PMREMGenerator(R).fromScene(E,.03).texture}
+const sun=new T.DirectionalLight(0xffdfb0,2.6);sun.position.set(8,14,9);S.add(sun);
+const rim=new T.DirectionalLight(0xffb765,2.2);rim.position.set(-9,5,-7);S.add(rim);
+
+const gold=new T.MeshStandardMaterial({color:0xe2a93f,metalness:1,roughness:.3});
+const stone=()=>new T.MeshStandardMaterial({color:0x2a211a,metalness:.8,roughness:.36,emissive:0xffa53a,emissiveIntensity:0});
+/* a moulded profile swept round a square plan */
+const sq=(pts,seg=4)=>{const g=new T.LatheGeometry(pts.map(p=>new T.Vector2(Math.max(p[0],.0001)*(seg===4?Math.SQRT2:1),p[1])),seg,seg===4?Math.PI/4:0);
+ if(seg>8)return g;const f=g.toNonIndexed();f.computeVertexNormals();return f};
+const mini=sq([[.5,0],[.5,.42],[.62,.46],[.62,.54],[.5,.6],[.52,.72],[.4,.92],[.18,1.04],[.08,1.1],[.08,1.24],[0,1.34]]);
+const tower=new T.Group();S.add(tower);
+const tiers=[];
+const add=(g,geo,m,y=0)=>{const o=new T.Mesh(geo,m);o.position.y=y;g.add(o);return o};
+
+/* plinth */
+{const g=new T.Group(),m=stone();
+ add(g,sq([[3.9,0],[3.9,.22],[3.7,.26],[3.7,.42],[3.45,.5],[3.3,.62],[3.3,1.02],[3.46,1.08],[3.46,1.2],[0,1.2]]),m);
+ add(g,sq([[3.72,.27],[3.74,.34],[3.72,.41]]),gold);add(g,sq([[3.47,1.08],[3.52,1.14],[3.47,1.2]]),gold);
+ const n=11,im=new T.InstancedMesh(new T.BoxGeometry(.2,.36,.12),gold,n*4),q=new T.Object3D();
+ for(let s=0;s<4;s++)for(let i=0;i<n;i++){q.rotation.y=s*Math.PI/2;q.position.set(0,.82,3.31).applyAxisAngle(new T.Vector3(0,1,0),s*Math.PI/2);const x=(i-(n-1)/2)*.58;q.position.add(new T.Vector3(x,0,0).applyAxisAngle(new T.Vector3(0,1,0),s*Math.PI/2));q.updateMatrix();im.setMatrixAt(s*n+i,q.matrix)}
+ g.add(im);g.userData={y:0,w:3.6,m,h:1.2};tower.add(g);tiers.push(g)}
+/* six agent floors, two storeys each: twelve storeys below the crown */
+let y=1.2;
+for(let t=0;t<6;t++){
+ const g=new T.Group(),m=stone(),y0=y;let up=0,w0;
+ for(let k=0;k<2;k++){
+  const j=t*2+k,w=3-j*.187,h=.72-j*.021;if(!k)w0=w;
+  add(g,sq([[w-.12,0],[w-.12,h*.5],[w-.02,h*.55],[w+.1,h*.62],[w+.12,h*.7],[w+.02,h*.82],[w-.1,h*.9],[w-.2,h],[0,h]]),m,up);
+  add(g,sq([[w+.1,h*.6],[w+.15,h*.66],[w+.13,h*.72]]),gold,up);
+  const n=Math.max(4,Math.round(w*3)),cell=(w*2-.1)/n,sc=Math.min(cell*.82,h*.62),im=new T.InstancedMesh(mini,gold,n*4+4),q=new T.Object3D(),Y=new T.Vector3(0,1,0);let c=0;
+  for(let s=0;s<4;s++)for(let i=0;i<n;i++){q.position.set((i-(n-1)/2)*cell,up+h*.86,w-.12).applyAxisAngle(Y,s*Math.PI/2);q.rotation.y=s*Math.PI/2;const big=i===(n>>1)&&n%2?1.35:1;q.scale.set(sc,sc*big,sc*.62);q.updateMatrix();im.setMatrixAt(c++,q.matrix)}
+  for(let s=0;s<4;s++){q.position.set(w-.16,up+h*.86,w-.16).applyAxisAngle(Y,s*Math.PI/2);q.scale.setScalar(sc*1.12);q.updateMatrix();im.setMatrixAt(c++,q.matrix)}
+  g.add(im);
+  /* pilasters */
+  const p=n+1,pm=new T.InstancedMesh(new T.BoxGeometry(.07,h*.5,.08),m,p*4);c=0;q.scale.setScalar(1);
+  for(let s=0;s<4;s++)for(let i=0;i<p;i++){q.position.set((i-n/2)*cell*.97,up+h*.25,w-.1).applyAxisAngle(Y,s*Math.PI/2);q.rotation.y=s*Math.PI/2;q.updateMatrix();pm.setMatrixAt(c++,q.matrix)}
+  g.add(pm);up+=h}
+ g.position.y=y0;g.userData={y:y0,w:w0,m,h:up};y+=up;tower.add(g);tiers.push(g)}
+/* crown: neck, eight-sided dome, lotus and finial */
+{const g=new T.Group(),m=stone();
+ add(g,sq([[.8,0],[.8,.12],[.66,.18],[.62,.5],[.8,.56],[0,.56]],8),m);
+ add(g,sq([[.9,.54],[1.14,.62],[1.2,.74],[1.1,.98],[.86,1.24],[.52,1.46],[.24,1.56],[0,1.58]],8),gold);
+ const pet=new T.InstancedMesh(new T.SphereGeometry(.17,10,8),gold,16),q=new T.Object3D();
+ for(let i=0;i<16;i++){const a=i*Math.PI/8;q.position.set(Math.cos(a)*.3,1.6,Math.sin(a)*.3);q.rotation.y=-a;q.scale.set(1.1,.45,.5);q.updateMatrix();pet.setMatrixAt(i,q.matrix)}g.add(pet);
+ add(g,sq([[.16,1.6],[.12,1.7],[.3,1.82],[.36,1.98],[.28,2.14],[.12,2.22],[.17,2.3],[.09,2.38],[.13,2.46],[.06,2.56],[.03,2.8],[0,2.98]],28),gold);
+ g.position.y=y;g.userData={y,w:1.1,m,h:2.98};tower.add(g);tiers.push(g)}
+
+/* kolam: one looping line around a diamond of dots, on the ground */
+{const N=15,px=1024,c=document.createElement('canvas');c.width=c.height=px;const x=c.getContext('2d'),u=px/(N+1),mid=(N-1)/2,has=(i,j)=>Math.abs(i-mid)+Math.abs(j-mid)<=mid&&i>=0&&j>=0&&i<N&&j<N;
+ x.strokeStyle=x.fillStyle='#ffe9c9';x.lineWidth=5;x.lineCap='round';
+ for(let i=0;i<N;i++)for(let j=0;j<N;j++)if(has(i,j)){
+  const cx=(i+1)*u,cy=(j+1)*u,r=u/2;x.beginPath();x.arc(cx,cy,4.5,0,7);x.fill();
+  const D=[[0,-1],[1,0],[0,1],[-1,0]];
+  for(let s=0;s<4;s++){const a=D[s],b=D[(s+1)%4],ka=has(i+a[0],j+a[1])?.42:0,kb=has(i+b[0],j+b[1])?.42:0,L=r*.62;
+   x.beginPath();x.moveTo(cx+a[0]*r,cy+a[1]*r);
+   x.bezierCurveTo(cx+a[0]*(r-L*ka)+b[0]*L,cy+a[1]*(r-L*ka)+b[1]*L,cx+b[0]*(r-L*kb)+a[0]*L,cy+b[1]*(r-L*kb)+a[1]*L,cx+b[0]*r,cy+b[1]*r);x.stroke()}}
+ const t=new T.CanvasTexture(c);t.anisotropy=8;t.colorSpace=T.SRGBColorSpace;
+ const o=new T.Mesh(new T.PlaneGeometry(21,21),new T.MeshBasicMaterial({map:t,transparent:true,opacity:.62,depthWrite:false}));o.rotation.x=-Math.PI/2;o.rotation.z=Math.PI/4;o.position.y=.01;tower.add(o)}
+
+/* a pillared hall leading to the tower; it rises from the ground when needed */
+const hall=new T.Group();S.add(hall);
+{const N=12,z=i=>15+i*5.6,dark=stone(),q=new T.Object3D(),inst=(geo,m,list)=>{const o=new T.InstancedMesh(geo,m,list.length);list.forEach((p,i)=>{q.position.set(...p);q.updateMatrix();o.setMatrixAt(i,q.matrix)});o.frustumCulled=false;hall.add(o)};
+ const at=[],mid=[],lamp=[];for(let i=0;i<N;i++){at.push([-3.7,0,z(i)],[3.7,0,z(i)]);mid.push([0,0,z(i)]);if(i%2)lamp.push([0,0,z(i)-2.8])}
+ inst(sq([[.85,0],[.85,.5],[.7,.58],[.7,.95],[.56,1.05],[0,1.05]]),dark,at);
+ inst(sq([[.5,1.05],[.44,1.3],[.42,4],[.4,6.3],[0,6.3]],12),dark,at);
+ inst(sq([[.44,1.05],[.58,1.16],[.46,1.32]],24),gold,at);inst(sq([[.43,3.1],[.52,3.2],[.55,3.36],[.52,3.52],[.43,3.62]],24),gold,at);
+ inst(sq([[.4,5.7],[.54,5.86],[.66,6.12],[.6,6.32],[.44,6.42]],24),gold,at);
+ inst(sq([[.5,6.4],[.95,6.75],[.95,7.02],[0,7.02]]),dark,at);inst(sq([[.96,6.76],[1,6.88],[.96,7]]),gold,at);
+ const beam=(w,h,d,y)=>{const g=new T.BoxGeometry(w,h,d);g.translate(0,y,0);return g};
+ inst(beam(9.2,.7,1,7.37),dark,mid);inst(beam(9.24,.1,1.06,7.12),gold,mid);inst(beam(9.24,.07,1.06,7.68),gold,mid);
+ inst(sq([[.02,6.02],[.02,7.4]],8),gold,lamp);inst(sq([[0,5.3],[.08,5.36],[.12,5.46],[.42,5.62],[.5,5.76],[.42,5.74],[.1,5.72],[.06,5.9],[.02,6.04]],24),gold,lamp);
+ const fl=[];lamp.forEach(p=>{for(let k=0;k<5;k++){const a=k*Math.PI*.4;fl.push([Math.cos(a)*.4,5.86,p[2]+Math.sin(a)*.4])}});
+ const f=new T.SphereGeometry(.055,8,8);f.scale(1,2.1,1);inst(f,new T.MeshBasicMaterial({color:new T.Color(0xffc562).multiplyScalar(3)}),fl);
+ const L=N*5.6+4,add2=(w,x,m,y)=>{const o=new T.Mesh(new T.PlaneGeometry(w,L),m);o.rotation.x=-Math.PI/2;o.position.set(x,y,12+L/2);hall.add(o)};
+ add2(9.4,0,new T.MeshStandardMaterial({color:0x1b1510,metalness:.75,roughness:.32}),.03);add2(.08,-2.2,gold,.04);add2(.08,2.2,gold,.04);
+ for(const p of mid){const o=new T.Mesh(new T.PlaneGeometry(4.4,.06),gold);o.rotation.x=-Math.PI/2;o.position.set(0,.045,p[2]);hall.add(o)}}
+
+/* gold leaf in the air */
+const NF=200,leaf=new T.InstancedMesh(new T.PlaneGeometry(.075,.1),new T.MeshStandardMaterial({color:0xf0c060,metalness:1,roughness:.25,side:T.DoubleSide}),NF),fl=[],fo=new T.Object3D();
+for(let i=0;i<NF;i++){const r=i*.618034%1,s=i*.754877%1,v=i*.569840%1;fl.push([(r-.5)*24,s*17,i<130?(v-.5)*20:12+v*66,r*6,s*6,.25+v*.35])}
+S.add(leaf);leaf.frustumCulled=false;
+
+/* camera: a angle, h height, d distance, y look-at, x and v picture shift, f lens, e floors apart,
+   g two floors lit, r hall raised, w floors turned. "to" is where the view travels while its section scrolls by. */
+const Z={x:0,v:0,f:32,e:0,g:0,r:0,w:0};
+const P={hero:{a:.45,h:3.2,d:25,y:5.7,x:.21,to:{a:.95,d:21}},
+ base:{a:-.15,h:2.6,d:13.5,y:2,x:.24,to:{a:.75}},
+ apart:{a:.75,h:9,d:37,y:8.9,x:.17,v:.035,e:1,to:{a:1.5}},
+ crown:{a:1.5,h:11.6,d:12,y:10.6,x:.23,to:{a:2.5,h:14}},
+ hall:{a:0,h:3.3,d:84,y:4.4,f:50,r:1,to:{d:17,h:3.8,y:6.5}},
+ side:{a:2.6,h:8,d:24,y:6},
+ serve:{a:2.6,h:15,d:27,y:4.5,to:{a:3.1,h:8}},
+ twist:{a:2.9,h:6,d:27,y:6,w:1,e:.45,to:{a:3.8,w:0,e:0}},
+ two:{a:3.6,h:4.6,d:20,y:4.6,x:.22,e:.38,g:1,to:{a:4.3,d:16.5}}};
+const M={hero:{a:.45,d:36,h:3,x:.05,v:.29,to:{a:.95}},base:{d:23,x:0,v:-.12},apart:{d:52,x:-.1,v:-.14},crown:{d:21,x:0,v:-.08},hall:{f:62},serve:{d:44},twist:{d:44},two:{d:34,x:0,v:-.2,to:{a:4.3}}};
+const marks=[...document.querySelectorAll('[data-pose]')],labels=document.getElementById('labels'),spans=[...labels.children],start=document.getElementById('start');
+let W,H,now=null,phone,stops=[];
+const size=()=>{W=innerWidth;H=innerHeight;phone=W<=800;R.setPixelRatio(Math.min(devicePixelRatio||1,phone?1.6:1.8));R.setSize(W,H,false);C.aspect=W/H;
+ stops=marks.map(e=>{const r=e.getBoundingClientRect(),n=e.dataset.pose,p={...Z,...P[n],...(phone&&M[n])};if(phone&&n==='hero'&&document.documentElement.lang==='ta')p.v=.45;return{t:r.top+scrollY,b:r.bottom+scrollY,p,q:{...p,...p.to}}});
+ tilts.forEach(o=>{let y=0,e=o.e;while(e){y+=e.offsetTop;e=e.offsetParent}o.y=y+o.e.offsetHeight/2});kick()};
+const ease=t=>t*t*(3-2*t);
+const mix=(a,b,k)=>{const o={};for(const n in Z)o[n]=a[n]+(b[n]-a[n])*k;for(const n of'ahdy')o[n]=a[n]+(b[n]-a[n])*k;return o};
+const at=(o,c)=>mix(o.p,o.q,Math.min(1,Math.max(0,(c-o.t)/(o.b-o.t))));
+const want=()=>{const c=scrollY+H/2,L=stops;let i=0;while(i<L.length-1&&c>L[i+1].t)i++;
+ const half=j=>Math.min(H*.9,.65*Math.min(L[j].b-L[j].t,L[j-1].b-L[j-1].t))/2,v=at(L[i],c);
+ if(i&&c<L[i].t+half(i)){const h=half(i);return mix(at(L[i-1],c),v,ease((c-L[i].t+h)/h/2))}
+ if(L[i+1]&&c>L[i+1].t-half(i+1)){const h=half(i+1);return mix(v,at(L[i+1],c),ease((c-L[i+1].t+h)/h/2))}
+ return v};
+/* page panels turn in depth as they pass; they lie flat in the middle of the screen */
+const tilts=calm?[]:[['.day li',1],['#story .step>div',2],['.list article,#work li,.faq div',3],['.serve article',1]].flatMap(([q,k])=>[...document.querySelectorAll(q)].map((e,i)=>({e,k,i,y:0})));
+const turn=()=>{const c=scrollY+H/2;for(const {e,k,i,y} of tilts){const t=(y-c)/H;if(Math.abs(t)>1.2)continue;
+ const n=Math.sign(t)*Math.max(0,Math.abs(t)-.14),u=Math.max(0,t-.16),q=phone?.55:1;
+ e.style.transform=!n||k===3&&!u?'':'perspective(1200px) '+(k===1?`translateZ(${-Math.abs(n)*420*q}px) rotateY(${(i%2?-1:1)*n*52*q}deg)`:k===2?`translateZ(${-Math.abs(n)*300*q}px) rotateX(${-n*34*q}deg)`:`translate3d(0,${u*(70+i%3*70)*q}px,${-u*460*q}px) rotateX(${-u*62*q}deg)`)}};
+const v3=new T.Vector3();let mx=0,my=0;
+const draw=s=>{
+ const w=want();if(!now||calm)now=w;else for(const n in w)now[n]+=(w[n]-now[n])*.085;
+ const p=now,sway=1-p.r*.92,a=p.a+((calm?0:Math.sin(s*.16)*.07)+mx*.08)*sway;
+ if(C.fov!==p.f){C.fov=p.f;C.updateProjectionMatrix()}hall.visible=p.r>.01;hall.position.y=(ease(Math.min(1,p.r))-1)*9;turn();
+ C.position.set(Math.sin(a)*p.d,p.h+my*.4,Math.cos(a)*p.d);C.lookAt(0,p.y,0);C.setViewOffset(W,H,-p.x*W,-p.v*H,W,H);C.updateMatrixWorld();
+ tiers.forEach((g,i)=>{g.position.y=g.userData.y+p.e*i*1.02;g.rotation.y=p.w*(i-3)*.42;g.userData.m.emissiveIntensity=(i===1||i===2)?p.g*.55:0});
+ for(let i=0;i<NF;i++){const f=fl[i];fo.position.set(f[0]+Math.sin(s*.3+f[3])*.8,((f[1]-s*f[5]+scrollY*.005)%17+17)%17,f[2]);fo.rotation.set(f[3]+s*f[5],f[4]+s*.6,0);fo.updateMatrix();leaf.setMatrixAt(i,fo.matrix)}
+ leaf.instanceMatrix.needsUpdate=true;
+ const op=Math.max(0,(p.e-.6)/.4)*(1-p.g);labels.style.opacity=op;
+ if(op>0)tiers.forEach((g,i)=>{const u=g.userData;v3.set(Math.cos(a)*(u.w+.25),g.position.y+u.h*.45,-Math.sin(a)*(u.w+.25)).project(C);spans[i].style.transform=`translate(${(v3.x+1)/2*W}px,${(1-v3.y)/2*H}px) translateY(-50%)`});
+ S.fog.near=p.d+2-p.r*(p.d-10);S.fog.far=p.d+30;R.render(S,C)};
+let raf=0;const seen=()=>!document.hidden&&start.getBoundingClientRect().top>-H*.2;
+const loop=t=>{raf=0;if(!seen())return;draw(t/1000);if(!calm)raf=requestAnimationFrame(loop)};
+const kick=()=>{if(!raf)raf=requestAnimationFrame(loop)};
+addEventListener('resize',size);addEventListener('scroll',kick,{passive:true});document.addEventListener('visibilitychange',kick);
+if(!calm&&matchMedia('(hover:hover)').matches)addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
+new ResizeObserver(size).observe(document.body);size();
+})()}catch(e){console.warn('3D view unavailable',e);document.getElementById('stage').remove();document.getElementById('labels').remove()}}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
