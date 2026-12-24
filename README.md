@@ -1,9 +1,9 @@
 # WARAH AI Solutions landing page
 
-One static page, `index.html`, with no build step. English by default, Tamil on a button.
+A static page: `index.html` and `img/`. English by default, Tamil on a button.
 
-- Text: English is in the HTML. Tamil is in the `TA` object in the script, matched by `data-t` keys.
-- 3D scene: three.js 0.160.0 from jsDelivr. Camera views are in the `P` (desktop) and `M` (phone) objects.
-- Form: saves to a Google Sheet once `SHEET_URL` in `index.html` is set. See `google-sheet/setup.md`.
-- Hosting: GitHub Pages from the `gh-pages` branch, which holds the same files as `main`.
-- With a custom domain, also change the `og:image` address in `index.html`.
+- To edit text, change `src/page.html`, where each text is written once as `[[key|English|Tamil]]`, then run `python3 src/build.py`. Do not edit `index.html` by hand, except `SHEET_URL` if you also change it in `src/page.html`.
+- The turning tower is 36 rendered images (`img/f00.webp` to `f35.webp`) blended while scrolling. `src/scene.py` and `src/final.py` made them with Blender (`pip install bpy`).
+- The form saves to a Google Sheet once `SHEET_URL` is set. See `google-sheet/setup.md`.
+- GitHub Pages serves the `gh-pages` branch, which holds the same files as `main`.
+- With a custom domain, also change the `og:image` address.
